@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T11:49:23+00:00",
+  "generated_at": "2026-12-18T11:30:01+00:00",
   "countries": {
     "UA": {
-      "eur_per_litre": 1.8664,
-      "local_price": 90.63,
+      "eur_per_litre": 1.8621,
+      "local_price": 90.18,
       "currency": "UAH",
-      "data_date": "2026-12-17",
-      "fx_rate": 48.5583,
-      "fx_rate_date": "2026-12-17",
+      "data_date": "2026-12-18",
+      "fx_rate": 48.4295,
+      "fx_rate_date": "2026-12-18",
       "source_label": "АЗС24 · середня по Україні",
       "source_url": "https://azs24.com.ua/dp/",
       "history": [
@@ -291,6 +291,12 @@
           "date": "2026-12-17",
           "local_price": 90.63,
           "eur_per_litre": 1.8664,
+          "currency": "UAH"
+        },
+        {
+          "date": "2026-12-18",
+          "local_price": 90.18,
+          "eur_per_litre": 1.8621,
           "currency": "UAH"
         }
       ]
