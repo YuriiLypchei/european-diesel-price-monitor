@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:58:54+00:00",
+  "generated_at": "2026-12-21T13:22:58+00:00",
   "countries": {
     "UA": {
       "eur_per_litre": 1.853,
@@ -8,7 +8,7 @@
       "data_date": "2026-12-20",
       "fx_rate": 48.4295,
       "fx_rate_date": "2026-12-20",
-      "source_label": "АЗС24 · середня по Україні",
+      "source_label": "АЗС24 · останні доступні дані (оновлення не вдалося)",
       "source_url": "https://azs24.com.ua/dp/",
       "history": [
         {
@@ -321,12 +321,6 @@
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
-        {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.432,
-          "local_price": 1.432,
-          "currency": "EUR"
-        },
         {
           "date": "2025-12-22",
           "eur_per_litre": 1.408,
@@ -650,12 +644,6 @@
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
         {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.378,
-          "local_price": 33.474,
-          "currency": "CZK"
-        },
-        {
           "date": "2025-12-22",
           "eur_per_litre": 1.346,
           "local_price": 32.723,
@@ -977,12 +965,6 @@
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
-        {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.515,
-          "local_price": 1.515,
-          "currency": "EUR"
-        },
         {
           "date": "2025-12-22",
           "eur_per_litre": 1.498,
@@ -1306,12 +1288,6 @@
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
         {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.59,
-          "local_price": 1.59,
-          "currency": "EUR"
-        },
-        {
           "date": "2025-12-22",
           "eur_per_litre": 1.58,
           "local_price": 1.58,
@@ -1633,12 +1609,6 @@
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
-        {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.453,
-          "local_price": 6.135,
-          "currency": "PLN"
-        },
         {
           "date": "2025-12-22",
           "eur_per_litre": 1.436,
@@ -1962,12 +1932,6 @@
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
         {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.515,
-          "local_price": 1.515,
-          "currency": "EUR"
-        },
-        {
           "date": "2025-12-22",
           "eur_per_litre": 1.497,
           "local_price": 1.497,
@@ -2289,12 +2253,6 @@
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
-        {
-          "date": "2025-12-15",
-          "eur_per_litre": 1.501,
-          "local_price": 1.501,
-          "currency": "EUR"
-        },
         {
           "date": "2025-12-22",
           "eur_per_litre": 1.479,
