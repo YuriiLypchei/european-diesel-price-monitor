@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:32:46+00:00",
+  "generated_at": "2026-12-24T12:41:08+00:00",
   "countries": {
     "UA": {
-      "eur_per_litre": 1.839,
-      "local_price": 88.83,
+      "eur_per_litre": 1.8347,
+      "local_price": 88.16,
       "currency": "UAH",
-      "data_date": "2026-12-23",
-      "fx_rate": 48.3037,
-      "fx_rate_date": "2026-12-23",
+      "data_date": "2026-12-24",
+      "fx_rate": 48.0514,
+      "fx_rate_date": "2026-12-24",
       "source_label": "АЗС24 · середня по Україні",
       "source_url": "https://azs24.com.ua/dp/",
       "history": [
@@ -322,14 +322,20 @@
           "local_price": 88.83,
           "eur_per_litre": 1.839,
           "currency": "UAH"
+        },
+        {
+          "date": "2026-12-24",
+          "local_price": 88.16,
+          "eur_per_litre": 1.8347,
+          "currency": "UAH"
         }
       ]
     },
     "SK": {
-      "eur_per_litre": 1.761,
-      "local_price": 1.761,
+      "eur_per_litre": 1.718,
+      "local_price": 1.718,
       "currency": "EUR",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -644,14 +650,20 @@
           "eur_per_litre": 1.761,
           "local_price": 1.761,
           "currency": "EUR"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 1.718,
+          "local_price": 1.718,
+          "currency": "EUR"
         }
       ]
     },
     "CZ": {
-      "eur_per_litre": 1.64,
-      "local_price": 40.213,
+      "eur_per_litre": 1.593,
+      "local_price": 39.012,
       "currency": "CZK",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -966,14 +978,20 @@
           "eur_per_litre": 1.64,
           "local_price": 40.213,
           "currency": "CZK"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 1.593,
+          "local_price": 39.012,
+          "currency": "CZK"
         }
       ]
     },
     "AT": {
-      "eur_per_litre": 1.91,
-      "local_price": 1.91,
+      "eur_per_litre": 1.893,
+      "local_price": 1.893,
       "currency": "EUR",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -1288,14 +1306,20 @@
           "eur_per_litre": 1.91,
           "local_price": 1.91,
           "currency": "EUR"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 1.893,
+          "local_price": 1.893,
+          "currency": "EUR"
         }
       ]
     },
     "DE": {
-      "eur_per_litre": 2.08,
-      "local_price": 2.08,
+      "eur_per_litre": 2.078,
+      "local_price": 2.078,
       "currency": "EUR",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -1610,14 +1634,20 @@
           "eur_per_litre": 2.08,
           "local_price": 2.08,
           "currency": "EUR"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 2.078,
+          "local_price": 2.078,
+          "currency": "EUR"
         }
       ]
     },
     "PL": {
       "eur_per_litre": 1.516,
-      "local_price": 6.77,
+      "local_price": 6.71,
       "currency": "PLN",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -1932,14 +1962,20 @@
           "eur_per_litre": 1.516,
           "local_price": 6.77,
           "currency": "PLN"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 1.516,
+          "local_price": 6.71,
+          "currency": "PLN"
         }
       ]
     },
     "LT": {
-      "eur_per_litre": 2.078,
-      "local_price": 2.078,
+      "eur_per_litre": 2.037,
+      "local_price": 2.037,
       "currency": "EUR",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -2254,14 +2290,20 @@
           "eur_per_litre": 2.078,
           "local_price": 2.078,
           "currency": "EUR"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 2.037,
+          "local_price": 2.037,
+          "currency": "EUR"
         }
       ]
     },
     "LV": {
-      "eur_per_litre": 1.856,
-      "local_price": 1.856,
+      "eur_per_litre": 1.824,
+      "local_price": 1.824,
       "currency": "EUR",
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-21",
       "source_label": "Єврокомісія · Weekly Oil Bulletin (fuel-prices.eu)",
       "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
       "history": [
@@ -2576,6 +2618,12 @@
           "eur_per_litre": 1.856,
           "local_price": 1.856,
           "currency": "EUR"
+        },
+        {
+          "date": "2026-12-21",
+          "eur_per_litre": 1.824,
+          "local_price": 1.824,
+          "currency": "EUR"
         }
       ]
     }
@@ -2587,7 +2635,7 @@
       "dataset_url": "https://www.fuel-prices.eu/research/",
       "licence": "CC BY 4.0",
       "frequency": "weekly",
-      "latest_week": "2026-12-14"
+      "latest_week": "2026-12-21"
     },
     "ua": {
       "name": "АЗС24, national diesel retail average; EUR conversion by National Bank of Ukraine",
